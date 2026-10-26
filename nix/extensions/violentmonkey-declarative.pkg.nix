@@ -19,7 +19,7 @@ let
   pnpmDeps = fetchPnpmDeps {
     inherit src pnpm;
     pname = "violentmonkey-pnpm-deps";
-    hash = "sha256-TwVrzdknctcPdxOHWNW/Re25d85RMe1YUXy8TN/GrCs=";
+    hash = "sha256-UejNr4/nJBQXMM2EnlFv+EJ4UhDnYNCTiMnik+jRw3M=";
     fetcherVersion = 4; # https://nixos.org/manual/nixpkgs/stable/#javascript-pnpm-fetcherVersion
   };
 in

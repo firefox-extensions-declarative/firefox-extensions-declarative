@@ -100,9 +100,9 @@
       },
       "branch": "declarative",
       "submodules": false,
-      "revision": "707e3a379d82b6616f1c96ff50b40c1948ef0e13",
-      "url": "https://github.com/firefox-extensions-declarative/violentmonkey-declarative/archive/707e3a379d82b6616f1c96ff50b40c1948ef0e13.tar.gz",
-      "hash": "sha256-j1EzaN9JfoEbeItPP6UhCbVBL07A36jUleTZ2902M9o="
+      "revision": "a8a4720d8c3fa9386bf7297c506fea56ee6df487",
+      "url": "https://github.com/firefox-extensions-declarative/violentmonkey-declarative/archive/a8a4720d8c3fa9386bf7297c506fea56ee6df487.tar.gz",
+      "hash": "sha256-m7Y4mSpW0ErLSTz7jIW2tfZaesnO/oTbHUDT4tO9S+c="
     },
     "youtube-shorts-block-declarative": {
       "type": "Git",
