@@ -9,9 +9,9 @@
       },
       "branch": "declarative",
       "submodules": false,
-      "revision": "84bdafc29f82a17528b8b3196fc1e15d47e5fffa",
-      "url": "https://github.com/firefox-extensions-declarative/darkreader-declarative/archive/84bdafc29f82a17528b8b3196fc1e15d47e5fffa.tar.gz",
-      "hash": "sha256-ImPvZ1f5lC7cBxXVNnPZfKTdwLnuOPxiVyabMuEP3vY="
+      "revision": "08b233675429da7ba0eb43ad828450c8854cc5ae",
+      "url": "https://github.com/firefox-extensions-declarative/darkreader-declarative/archive/08b233675429da7ba0eb43ad828450c8854cc5ae.tar.gz",
+      "hash": "sha256-jyUcwGpz5Y933s3e22CkfssgEGm5k2NgGI9dBhAUFnM="
     },
     "dearrow-declarative": {
       "type": "Git",
