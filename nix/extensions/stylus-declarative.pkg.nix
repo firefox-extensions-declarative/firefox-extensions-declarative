@@ -15,7 +15,7 @@ let
   pnpmDeps = fetchPnpmDeps {
     inherit src pnpm;
     pname = "stylus-pnpm-deps";
-    hash = "sha256-CwLZFFZQJvJV07CH2EcHIHwVWYAH9g95sthwXDmrMu0=";
+    hash = "sha256-OtTU5WlhHJL+NQKo8hEo9+Ti2UW5Gq1tana1UjAv09E=";
     fetcherVersion = 4; # https://nixos.org/manual/nixpkgs/stable/#javascript-pnpm-fetcherVersion
   };
 in

@@ -61,9 +61,9 @@
       },
       "branch": "declarative",
       "submodules": false,
-      "revision": "232363dc710517090e0ae85f180af43c88496782",
-      "url": "https://github.com/firefox-extensions-declarative/stylus-declarative/archive/232363dc710517090e0ae85f180af43c88496782.tar.gz",
-      "hash": "sha256-ajDa9WioCsLy+aUbhJ7aAPCsxQJGo2ZIJiXNC+l1Vx0="
+      "revision": "01dabb22fba84e3462a0431c993aa19a4e007137",
+      "url": "https://github.com/firefox-extensions-declarative/stylus-declarative/archive/01dabb22fba84e3462a0431c993aa19a4e007137.tar.gz",
+      "hash": "sha256-sPjKAHOglEwiaKU362ibBpEpEgXDZRz1xSCt2+BX7uY="
     },
     "surfingkeys-declarative": {
       "type": "Git",
